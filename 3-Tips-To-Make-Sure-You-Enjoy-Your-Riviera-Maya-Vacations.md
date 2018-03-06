@@ -12,8 +12,8 @@ Thanks to its unique geography, the Riviera Maya offers plenty of opportunities 
 
 There are plenty of first-class restaurants in the Riviera Maya, but you aren’t going to get the authentic experience unless you eat where the locals eat. Some of the best restaurants are hole-in-the-wall eateries with recipes handed down through many generations. Speaking to a local can give you an idea of the best places to eat, and some of the areas favorite foods.
 
-**Remember: **
+**Remember:**
 
 Taking time to do your research will help you have fun-filled vacation without breaking the bank.
 
-**Author Bio :**Loco Gringo is the perfect guide for people planning a [Riviera Maya vacations](https://www.locogringo.com/mexico/vacation-destinations/riviera-maya/). From hotel accommodations to adventure tour guides, we can help you plan a memorable vacation.
+**Author Bio :** Loco Gringo is the perfect guide for people planning a [Riviera Maya vacations](https://www.locogringo.com/mexico/vacation-destinations/riviera-maya/). From hotel accommodations to adventure tour guides, we can help you plan a memorable vacation.
