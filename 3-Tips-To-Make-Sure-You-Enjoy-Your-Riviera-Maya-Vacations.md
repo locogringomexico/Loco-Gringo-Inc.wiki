@@ -16,4 +16,4 @@ There are plenty of first-class restaurants in the Riviera Maya, but you aren’
 
 Taking time to do your research will help you have fun-filled vacation without breaking the bank.
 
-**Author Bio :** Loco Gringo is the perfect guide for people planning a [Riviera Maya vacations](https://www.locogringo.com/mexico/vacation-destinations/riviera-maya/). From hotel accommodations to adventure tour guides, we can help you plan a memorable vacation.
+**Author Bio :**Loco Gringo is the perfect guide for people planning a [Riviera Maya vacations](https://www.locogringo.com/mexico/vacation-destinations/riviera-maya/). From hotel accommodations to adventure tour guides, we can help you plan a memorable vacation.
